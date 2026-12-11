@@ -1,2 +1,8 @@
 # Shield_Artical
 Choosing the best AFCAT coaching in Lucknow can help aspiring candidates prepare effectively for the Air Force Common Admission Test (AFCAT). With proper guidance, structured study plans, experienced faculty, and regular mock tests, students can strengthen their preparation and improve their chances of qualifying for the Indian Air Force.
+# What Happens at AFSB Interview After Clearing AFCAT? Day-by-Day Guide Including CPSS and PABT Rules
+After clearing AFCAT, candidates are called for the AFSB interview which usually lasts 5 to 6 days. The process includes OIR, PP&DT, psychological tests, GTO tasks and a personal interview. Flying Branch candidates also have to clear CPSS which tests pilot aptitude and coordination. CPSS/PABT is a one-time test, so candidates who fail cannot attempt it again. Proper preparation, confidence and teamwork are important for success. 
+
+Clearing the AFCAT written exam is a big achievement, but it is only the beginning of your journey towards joining the Indian Air Force. After qualifying AFCAT, candidates are called for the Air Force Selection Board interview where the personality, leadership, decision-making, confidence and suitability for the officer role are assessed of the shortlisted candidates in the written exam.
+
+The AFSB process generally includes screening tests, psychological tests, group activities, a personal interview and, for eligible Flying Branch candidates, the Computerized Pilot Selection System (CPSS). Understanding the process in advance will help you in your preparation without confusion or unnecessary stress. Shield Defence Academy, AFCAT training classes in Lucknow are all there for you, to guide, to inform and support your preparation.
